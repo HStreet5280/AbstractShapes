@@ -8,4 +8,7 @@ public abstract class Shape {
 	
 	// Abstract method for volume calc
 	public abstract double volume();
+	
+	// Abstract method for output of volume and surface area
+	public abstract String toString();
 }
