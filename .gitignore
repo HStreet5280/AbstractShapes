@@ -1,0 +1,15 @@
+# Ignore compiled class files
+*.class
+
+# Ignore Eclipse project files
+*.project
+*.classpath
+*.settings/
+
+# Ignore IntelliJ IDEA files
+*.iml
+.idea/
+
+# Ignore build output directories
+/bin/
+/out/
